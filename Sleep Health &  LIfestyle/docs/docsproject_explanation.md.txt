@@ -1,0 +1,5 @@
+This project explores the relationship between lifestyle habits and sleep health.
+
+The dataset was cleaned and analyzed in Excel. Pivot tables were used to summarize the data and pivot charts were used to build the interactive dashboard.
+
+Slicers allow users to dynamically filter the dashboard by sleep duration and stress level.
